@@ -1,0 +1,16 @@
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\entity\MovementType.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\service\StockMovementService.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\dto\ProductDTO.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\entity\Category.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\service\ProductService.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\InventoryApplication.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\repository\ProductRepository.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\service\CategoryService.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\controller\CategoryController.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\controller\ProductController.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\entity\Product.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\dto\StockMovementDTO.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\repository\CategoryRepository.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\repository\StockMovementRepository.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\entity\StockMovement.java
+C:\Users\Javii\Downloads\inventory_full_project\inventory_backend\src\main\java\com\example\inventory\controller\StockController.java
